@@ -14,7 +14,6 @@
 | [SiNMD Smart Clinic Assistant](SiNMD%20Smart%20Clinic%20Assistant/SiNMD%20Smart%20Clinic%20Assistant.md) | กรณีศึกษา; ไม่รวมซอร์สโค้ดระบบจริง |
 | [Smart Expense Tracker & Document Workflow Automation via LINE OA](Smart%20Expense%20Tracker%20%26%20Document%20Workflow%20Automation%20via%20LINE%20OA/Smart%20Expense%20Tracker%20%26%20Document%20Workflow%20Automation%20via%20LINE%20OA.md) | กรณีศึกษา; ไม่รวมซอร์สโค้ดระบบจริง |
 | [submission_system_with_line_liff_apps_script](submission_system_with_line_liff_apps_script/document_submission_system_with_line_liff_apps_script.md) | กรณีศึกษา; ไม่รวมซอร์สโค้ดระบบจริง |
-
 | [Recent independent projects](recent-independent-projects.md) | Local AI, ระบบนัดหมายด้วยข้อมูลสมมติ และงานต้นแบบแอนิเมชัน; ระบุสถานะและข้อจำกัดตามจริง |
 
 ## การรักษาความลับ
